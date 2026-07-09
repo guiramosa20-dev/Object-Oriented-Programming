@@ -1,2 +1,2 @@
 # Object-Oriented-Programming
-Meus primeiros códigos estudando POO em Java
+Códigos de exercícios e desafios do curso de POO em Python do Curso em Vídeo.
