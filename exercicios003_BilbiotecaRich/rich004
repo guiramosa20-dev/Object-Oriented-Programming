@@ -1,0 +1,11 @@
+from rich import print
+from rich import inspect
+from rich.traceback import install
+install()
+
+def divisao(x,y):
+    return x/y;
+
+inspect(int, all=True)
+
+print(divisao(10,0))
